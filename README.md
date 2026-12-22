@@ -1,24 +1,8 @@
-## Hi there 👋
-**## 🐦 Flappy Bird: Git Edition**
-*Play this in super hard mode and try to set the highest score!*
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="town-dusk.svg">
+  <img src="town-day.svg" width="100%" alt="A maple leaf blows over the sea and lands on a sleeping cat, beside a hillside town where every house is a day of work">
+</picture>
 
-[🎮 Play Now](https://sazidch.github.io/git_bird/)
+**Every house is a day I worked.** Busy days get taller houses. If a window is lit and a chimney is smoking, I worked today.
 
-
-<!--
-**SazidCH/SazidCH** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
-
-![GitHub Snake](https://github.com/SazidCH/snk_temp/blob/output/github-contribution-grid-snake.svg)
-<!--(https://SazidCH.github.io/snk_temp/)
+The leaf is from my profile photo. The cat was here first.
